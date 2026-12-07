@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOPICS Clearance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">SST</div>
+        <div><strong>TOPICS</strong><span>Clearance System</span></div>
+      </div>
+
+      <nav id="mainNav">
+        <p class="nav-label">MAIN MENU</p>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <label class="role-label" for="roleSelect">View as</label>
+        <select id="roleSelect">
+          <option value="student">Student</option>
+          <option value="officer">Department Officer</option>
+          <option value="admin">Administrator</option>
+        </select>
+      </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+        <div class="search-box">⌕ <input id="searchInput" type="search" placeholder="Search students or matriculation number"></div>
+        <div class="top-user"><div class="avatar">MY</div><div><strong id="topUserName">Maryam Yusuf</strong><span id="topUserRole">Student</span></div></div>
+      </header>
+
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
